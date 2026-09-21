@@ -1,0 +1,64 @@
+{
+    "version": 8,
+    "name": "Meridian Flight Charts - ARTCC",
+    "glyphs": "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+    "sources": {
+        "openmaptiles": {
+            "type": "vector",
+            "url": "https://tiles.openfreemap.org/planet"
+        },
+        "faa-artcc": {
+            "type": "geojson",
+            "data": "qrc:/qt/qml/Meridian/resources/artcc_boundaries.geojson"
+        },
+        "faa-artcc-centroids": {
+            "type": "geojson",
+            "data": "qrc:/qt/qml/Meridian/resources/artcc_centroids.geojson"
+        }
+    },
+    "layers": [
+        {
+            "id": "background",
+            "type": "background",
+            "paint": {
+                "background-color": "#11151c"
+            }
+        },
+        {
+            "id": "water",
+            "type": "fill",
+            "source": "openmaptiles",
+            "source-layer": "water",
+            "paint": {
+                "fill-color": "#090d14"
+            }
+        },
+        {
+            "id": "artcc-lines",
+            "type": "line",
+            "source": "faa-artcc",
+            "paint": {
+                "line-color": "#033080",
+                "line-width": 1.0,
+                "line-dasharray": [3, 3]
+            }
+        },
+
+        {
+            "id": "artcc-labels",
+            "type": "symbol",
+            "source": "faa-artcc-centroids",
+            "layout": {
+                "text-field": "{IDENT}",
+                "text-font": ["Noto Sans Bold"],
+                "text-size": 15,
+                "text-allow-overlap": false
+            },
+            "paint": {
+                "text-color": "#033080",
+                "text-halo-color": "#11151c",
+                "text-halo-width": 1.5
+            }
+        }
+    ]
+}

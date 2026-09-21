@@ -14,7 +14,7 @@ int main(int argc, char *argv[])
         "qt.positioning.*.debug=true\n"
         "maplibre.*.debug=true");
 
-    QQuickWindow::setGraphicsApi(QSGRendererInterface::Metal);
+    QQuickWindow::setGraphicsApi(QSGRendererInterface::OpenGL);
 
     const QGuiApplication app(argc, argv);
 
@@ -28,7 +28,7 @@ int main(int argc, char *argv[])
     engine.addImportPath(MAPLIBRE_QML_PATH);
     qDebug() << "Added MapLibre Paths.";
 
-    engine.load(QUrl(QStringLiteral("qrc:/qt/qml/Meridian/Main.qml")));
+    engine.load(QUrl(QStringLiteral("qrc:/qt/qml/Meridian/ui/Main.qml")));
 
     if (engine.rootObjects().isEmpty())
     {

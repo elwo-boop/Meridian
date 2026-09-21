@@ -29,8 +29,16 @@ qt_add_qml_module(MeridianApp
     URI Meridian 
     VERSION 0.1
     QML_FILES
-        Main.qml
+        ui/Main.qml
+    RESOURCES
+        styles/minimal_dark.json
+        resources/artcc_boundaries.geojson
+        resources/artcc_centroids.geojson
 )
+
+if(UNIX AND NOT APPLE)
+    target_link_options(MeridianApp PRIVATE "-Wl,--disable-new-dtags")
+endif()
 
 target_compile_definitions(MeridianApp 
     PRIVATE

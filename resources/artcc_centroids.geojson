@@ -1,0 +1,28 @@
+{
+    "type": "FeatureCollection",
+    "name": "centroid",
+    "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+    "features": [
+        { "type": "Feature", "properties": { "IDENT": "ZAB", "TYPE_CODE": "ARTCC", "NAME": "ALBUQUERQUE" }, "geometry": { "type": "Point", "coordinates": [ -107.322917229370083, 33.912573176123496 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZAU", "TYPE_CODE": "ARTCC", "NAME": "CHICAGO" }, "geometry": { "type": "Point", "coordinates": [ -88.737801792116443, 42.123896708842338 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZBW", "TYPE_CODE": "ARTCC", "NAME": "BOSTON" }, "geometry": { "type": "Point", "coordinates": [ -71.274185837555578, 43.055509040678366 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZDC", "TYPE_CODE": "ARTCC", "NAME": "WASHINGTON" }, "geometry": { "type": "Point", "coordinates": [ -77.262436161585967, 37.522342201639074 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZDV", "TYPE_CODE": "ARTCC", "NAME": "DENVER" }, "geometry": { "type": "Point", "coordinates": [ -104.753092138839477, 40.000179935299997 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZFW", "TYPE_CODE": "ARTCC", "NAME": "FORT WORTH" }, "geometry": { "type": "Point", "coordinates": [ -98.087602587066513, 33.662947754601944 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZHU", "TYPE_CODE": "ARTCC", "NAME": "HOUSTON" }, "geometry": { "type": "Point", "coordinates": [ -95.020077003187309, 29.793697007144532 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZID", "TYPE_CODE": "ARTCC", "NAME": "INDIANAPOLIS" }, "geometry": { "type": "Point", "coordinates": [ -84.419334056082377, 38.623312108777419 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZJX", "TYPE_CODE": "ARTCC", "NAME": "JACKSONVILLE" }, "geometry": { "type": "Point", "coordinates": [ -82.407294996913024, 30.700935817653484 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZKC", "TYPE_CODE": "ARTCC", "NAME": "KANSAS CITY" }, "geometry": { "type": "Point", "coordinates": [ -94.842894029936292, 38.164917457418005 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZLA", "TYPE_CODE": "ARTCC", "NAME": "LOS ANGELES" }, "geometry": { "type": "Point", "coordinates": [ -117.123228418422599, 34.582029068284363 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZLC", "TYPE_CODE": "ARTCC", "NAME": "SALT LAKE CITY" }, "geometry": { "type": "Point", "coordinates": [ -111.540812742250225, 43.662173994926036 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZMA", "TYPE_CODE": "ARTCC", "NAME": "MIAMI" }, "geometry": { "type": "Point", "coordinates": [ -80.990597606138767, 26.631999289435431 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZME", "TYPE_CODE": "ARTCC", "NAME": "MEMPHIS" }, "geometry": { "type": "Point", "coordinates": [ -90.026008931188755, 34.717483247385175 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZMP", "TYPE_CODE": "ARTCC", "NAME": "MINNEAPOLIS" }, "geometry": { "type": "Point", "coordinates": [ -94.437941184994173, 45.044874569678484 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZNY", "TYPE_CODE": "ARTCC", "NAME": "NEW YORK" }, "geometry": { "type": "Point", "coordinates": [ -71.80514457371271, 38.632948263547071 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZNY", "TYPE_CODE": "ARTCC", "NAME": "NEW YORK" }, "geometry": { "type": "Point", "coordinates": [ -75.804274058532997, 40.812757248813767 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZOA", "TYPE_CODE": "ARTCC", "NAME": "OAKLAND" }, "geometry": { "type": "Point", "coordinates": [ -121.448475417432874, 38.230272894131318 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZOB", "TYPE_CODE": "ARTCC", "NAME": "CLEVELAND" }, "geometry": { "type": "Point", "coordinates": [ -80.953081863947435, 41.515140326472788 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZSE", "TYPE_CODE": "ARTCC", "NAME": "SEATTLE" }, "geometry": { "type": "Point", "coordinates": [ -121.95707971722716, 45.397197731670286 ] } },
+        { "type": "Feature", "properties": { "IDENT": "ZTL", "TYPE_CODE": "ARTCC", "NAME": "ATLANTA" }, "geometry": { "type": "Point", "coordinates": [ -83.60161871234331, 33.763529058472209 ] } }
+    ]
+}
